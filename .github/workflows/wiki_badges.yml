@@ -1,12 +1,12 @@
 # .github/workflows/wiki_badges.yml
-# Publishes the pages in the folder "wiki" to this repository's wiki.
-name: Publish wiki
+# Publishes the pages in the folder "docs" to this repository's wiki.
+name: Publish GitHub Wiki
 
 on:
   push:
     branches: [main]
     paths:                        # run only when something relevant changed
-      - "wiki/**"
+      - "docs/**"
       - ".github/wiki_badges/**"             # badges.json and the icon files
       - ".github/workflows/wiki_badges.yml"
   workflow_dispatch:              # manual start from the Actions tab ("Run workflow")
@@ -31,6 +31,6 @@ jobs:
 
       - uses: wunditta/publish-wiki-badges-action@v1
         with:
-          path: wiki                               # folder with the pages (default)
+          path: docs                               # folder with the pages (default)
           badges: .github/wiki_badges              # folder with badges.json and the icons; remove this line to publish without badges
           force: ${{ inputs.force || false }}      # from the manual trigger; false on a push
