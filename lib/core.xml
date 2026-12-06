@@ -1,0 +1,29 @@
+<panel
+    id="InfoBoxCore"
+    active="false"
+    width="700"
+    height="500"
+    image=""
+    color="rgba(1,1,1,0.98)"
+    padding="0"
+    offsetXY = "0 -260"
+    >
+    <tablelayout autoCalculateHeight="true" rowBackgroundColor="rgba(0,0,0,0.5)">
+        <row preferredHeight="50"><text id="InfoBoxCoreHead" fontSize="30">Title</text></row>
+        <row preferredHeight="30" dontUseTableRowBackground="true">
+            <panel padding="20">
+                <text id="InfoBoxCoreBody" fontSize="20">Message</text>
+            </panel>
+        </row>
+        <row preferredHeight="75" dontUseTableRowBackground="true">
+            <panel padding="20">
+                <text id="InfoBoxCoreSub" fontSize="15">Additional Info</text>
+            </panel>
+        </row>
+        <row preferredHeight="50" dontUseTableRowBackground="true">
+            <panel padding="10" width="200">
+                <button id="InfoBoxCoreOK" onClick="UIInfoBox" width="200" color="white" textColor="black" fontStyle="Bold" fontSize="20">OK</button>
+            </panel>
+        </row>
+    </tablelayout>
+</panel>
