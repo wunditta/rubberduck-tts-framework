@@ -46,4 +46,4 @@ jobs:
           force: ${{ inputs.force || false }}      # from the manual trigger; false on a push
           reverse: ${{ inputs.reverse || false }}  # from the manual trigger; false on a push
           # first-run: reverse                     # take over a wiki written online: its pages are imported into the folder once
-          # badges: .github/wiki_badges              # folder with badges.json and the icons
+          badges: .github/wiki_badges              # folder with badges.json and the icons
