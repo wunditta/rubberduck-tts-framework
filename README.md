@@ -2,7 +2,7 @@
 
 This framework (short RTF) is a comprehensive collection of sophisticated functions for Tabletop Simulator scripts. They are divided into different modules you can insert into your code as needed.
 
-For more details see the [Wiki](wiki/home).
+For more details see the [Wiki](wiki).
 
 ## Updating
 
