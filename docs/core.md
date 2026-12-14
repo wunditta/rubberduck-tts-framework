@@ -2,7 +2,7 @@
 
 The core module has essential helper functions often used in other modules, but may be helpful on their own.
 
-This and many other modules are designed to allow addons to be loaded into the game (e.g. additional card decks or a whole new expansion). Addons can have their own code and can integrate into the core code without the need to change it (e.g. new states for the SM, additional steps in a setup procedure, or even a completely different setup procedure). For more info see [**`addons`**](addons.md).
+This and many other modules are designed to allow addons to be loaded into the game (e.g. additional card decks or a whole new expansion). Addons can have their own code and can integrate into the core code without the need to change it (e.g. new states for the SM, additional steps in a setup procedure, or even a completely different setup procedure). For more info see [**addons**](addons.md).
 
 This is a module of the "Rubberduck TTS Framework" with basic functions, so all other modules of the framework depend on.
 
@@ -116,7 +116,7 @@ getPreset("warning") -- Returns {addException = {severity=1, type="warning"}, sh
 
 An exception is when something goes wrong or something unexpected happens while the code runs, e.g. a note, warning or error. Typically this is notified to the players and requires some action from them. Exceptions are collected in a list, so that they can be dealt with later (e.g. after a state has finished and is set to be rerun, where it is only checked if the exceptions have been resolved yet). Exceptions are cleared only when done deliberately (with `clearExceptions`). If using a state machine (see module [statemachine](statemachine.md)) also when a state is started.
 
-####  regException(...) / addException<a id="regException"></a>
+#### regException(...) / addException<a id="regException"></a>
 
 Registers a new exception (`addException` does only this), displays notification (optional), and controls the flow of the state machine (if used; optional) all at once. Basically this a wrapper function for three functions and therefore the parameters for this are mainly the parameters for those wrapped functions. It is recommended to use [presets](#PresetsRTF) for this.
 
@@ -183,7 +183,7 @@ addDebug("warning", "preset 'mirror' has no entry for getSnapPos", p)
 |---|---|---|
 | [`boardsRTF={}`](#Places) | A table of base objects for placesRTF, mostly boardsRTF or mats with snap points. Those may have multiple states. | [tab]
 | [`onSaveLoadFuncsRTF={}`](#onSaveLoadFuncsRTF) | A table holding functions to be all run upon game save and load. | [func{}]
-| [`persistentDataRTF={}`](#persistentDataRTF) [tab] | A table to store persistent data in (survives save and load). | [tab]
+| [`persistentDataRTF={}`](#persistentDataRTF) | A table to store persistent data in (survives save and load). | [tab]
 | [`placesRTF={}`](#Places) | A table of keyed items, where the key is the place and the value specifies a snap point, a container, or a zone. | [tab]
 | [`exceptionTypesRTF`](#Exceptions) | The exception types (`error`, `note`, `info` by default) with their severity, title and color. | [tab{}]
 | [`PrefsRTF`](#PrefsRTF) | A table holding the user settings for the framework | [tab]

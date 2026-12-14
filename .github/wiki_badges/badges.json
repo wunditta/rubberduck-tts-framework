@@ -7,11 +7,6 @@
         "align": "absmiddle",   "//": "Vertical alignment of a badge in the text line (<img align>): baseline, middle, absmiddle, absbottom, texttop, top, bottom.",
         "height": 14,           "//": "Height of a badge in px (GitHub's body text is 16 px); everything else scales with it.",
         "codeHeight": 14,       "//": "Height inside a code span (GitHub renders code at 85 %); set equal to height for one size everywhere.",
-        "font": "Verdana, DejaVu Sans, sans-serif",
-        "fontSize": 0.8,        "//": "Text size as a multiple of the badge height.",
-        "baseline": 0.37,       "//": "Baseline below the badge centre as a multiple of the text size (centres the x-height).",
-        "radius": 0.25,         "//": "Corner radius as a multiple of the height (0 = square corners).",
-        "padding": 0.16,        "//": "Space between the badge edge and the text, as a multiple of the height.",
         "altGap": "&vert;",     "//": "Between alternatives ([str/num]). '&thinsp;' a thin space, '&vert;' is a pipe, or just /, etc.",
         "tableMinWidth": true,  "//": "A table column of badge-only cells is rendered very small and the badges shrink with it. True makes the column wider by adding some whitespace characters.",
         "only_named_badges": true,  "//": "True: a [name] becomes a badge only if the name is listed in colors_per_badge. False: every [name] becomes a badge (of type default or other if named there).",
@@ -26,14 +21,19 @@
         "shift": -0.05,              "//": "Fine positioning as a multiple of the height: positive moves the badge up, negative down.",
         "codeShift": -0.05,          "//": "The same inside code spans (default: shift).",
         "badgesInCodeSpans": true,   "//": "Tokens inside `code spans` become badges too (fenced code blocks never).",
+        "font": "Verdana, DejaVu Sans, sans-serif",   "//": "Badge text is measured with Verdana's metrics.",
+        "fontSize": 0.8,             "//": "Text size as a multiple of the badge height.",
+        "baseline": 0.37,            "//": "Baseline below the badge centre as a multiple of the text size (centres the x-height).",
+        "radius": 0.25,              "//": "Corner radius as a multiple of the height (0 = square corners).",
+        "padding": 0.16,             "//": "Space between the badge edge and the text, as a multiple of the height.",
         "//icon": "name.SVG in same folder as this. rotate is in degrees. height, padding (left of the icon) and gap (between icon and text) as multiples of the badge height. color applies only if the SVG uses currentColor.",
         "icon": {
-            "name": "",
-            "rotate": 0,
-            "height": 0.84,
-            "padding": 0.2,
-            "gap": 0.12,
-            "color": ""
+            "name": "",              "//": "Icons in same folder as this. Give 'name.ext' here.",
+            "rotate": 0,             "//": "Rotation in degrees",
+            "height": 0.84,          "//": "The height of the icon (relative to global 'height')",
+            "padding": 0.2,          "//": "The empty space left of the icon.",
+            "gap": 0.12,             "//": "Distance between the icon and the text.",
+            "color": "",             "//": "The fallback color is nothing else spec."
         }
     },
 
