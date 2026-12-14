@@ -39,7 +39,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      - uses: wunditta/publish-wiki-badges-action@v1
+      - uses: wunditta/publish-wiki-badges-action@v1.3.0
         with:
           mode: overwrite                          # overwrite / guard / sync, see the top of this file
           path: docs                               # folder with the pages (default)
